@@ -44,7 +44,7 @@ footer a{color:#8fd8ff}
     <div class="logo"><svg viewBox="0 0 24 24"><path d="M12 3 20 8v7l-8 6-8-6V8l8-5Z"/><path d="m8.5 12 2.5 2.5 4.5-5"/></svg></div>
     <h1>Hero Compass</h1>
     <p class="sub">تختار هيروك ولاينك في ثانية، وتشوف البناء والإمبلم والكاونترات في لمحة، مع أوفرلاي صغير تقدر تحركه وتكبّره بنفسك.</p>
-    <a class="btn" href="https://github.com/ahmdmostafa997-gif/MLBBHelper-Download/raw/main/HeroCompass.apk">تحميل التطبيق</a>
+    <a class="btn" href="https://github.com/ahmdmostafa997-gif/MLBBHelper-Download/raw/main/HeroCompass.apk">تحميل التطبيق</a><div id="dlc" style="margin-top:10px;font-size:13px;color:#5A6B85">عدد التنزيلات: <b id="dlv">-</b></div>
     <div class="meta">ملف APK مجاني · أندرويد 7 أو أحدث</div>
     <div class="meta" id="verline">أحدث إصدار: <span id="ver">1.1.0</span></div>
   </div>
@@ -99,5 +99,5 @@ footer a{color:#8fd8ff}
   </footer>
 </div>
   <div id="stats" style="display:flex;gap:10px;justify-content:center;margin:18px 0"><div style="background:#EEF2FF;border:1px solid #E3E8F5;border-radius:14px;padding:10px 18px;text-align:center"><div style="font-size:12px;color:#5A6B85">زوار</div><div id="vCount" style="font-size:20px;font-weight:700;color:#4F46E5">-</div></div><div style="background:#E8F7F3;border:1px solid #CFEDE5;border-radius:14px;padding:10px 18px;text-align:center"><div style="font-size:12px;color:#5A6B85">مشاهدات</div><div id="mCount" style="font-size:20px;font-weight:700;color:#0F9E86">-</div></div></div><script>(function(){var b='https://abacus.jasoncameron.dev',n='ahmdmlbbpage';function j(u){return fetch(u,{cache:'no-store'}).then(function(r){return r.json()})}j(b+'/hit/'+n+'/views').then(function(d){document.getElementById('mCount').textContent=d.value}).catch(function(){});var s=false;try{s=!!localStorage.getItem('mlbb_visitor')}catch(e){}if(!s){j(b+'/hit/'+n+'/visitors').then(function(d){document.getElementById('vCount').textContent=d.value;try{localStorage.setItem('mlbb_visitor','1')}catch(e){}}).catch(function(){})}else{j(b+'/get/'+n+'/visitors').then(function(d){document.getElementById('vCount').textContent=d.value}).catch(function(){})}})();</script>
-</body>
+<script>function dcu(v){document.getElementById("dlv").textContent=v}function dcl(){fetch("https://abacus.jasoncameron.dev/get/ahmdmostafa997/herocompass_dl",{cache:"no-store"}).then(function(r){return r.json()}).then(function(d){dcu(d.value||0)}).catch(function(){})}function dch(){fetch("https://abacus.jasoncameron.dev/hit/ahmdmostafa997/herocompass_dl",{cache:"no-store",keepalive:true}).then(function(r){return r.json()}).then(function(d){dcu(d.value||0)}).catch(function(){})}document.addEventListener("DOMContentLoaded",function(){dcl();var a=document.querySelector("a.btn");if(a){a.addEventListener("click",dch)}});</script></body>
 </html>
